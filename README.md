@@ -56,7 +56,7 @@ Also on Hugging Face Spaces: [huggingface.co/spaces/SreyaThota/pipeline-medic](h
 | Tracing: span per graph stage and per tool call (`var/traces.jsonl`), latency and tool success-rate summary | ✅ Shipped (v0.7) |
 | Security suite (80 tests, `pytest -m security`) and threat model ([`docs/security.md`](docs/security.md)) | ✅ Shipped (v0.8) |
 | Interactive Streamlit demo of the full graph, with approve / reject (`demo/app.py`) | ✅ Shipped (v1.0) |
-| Docker image and GitHub Actions sync for a Hugging Face Space (`deploy/huggingface/`) | ✅ Built (v1.0); the Space goes live once it is created |
+| Docker image and GitHub Actions sync for a Hugging Face Space (`deploy/huggingface/`) | ✅ Live: [huggingface.co/spaces/SreyaThota/pipeline-medic](https://huggingface.co/spaces/SreyaThota/pipeline-medic) |
 | External ticket / notification backends (GitHub Issues, Slack, ...) | ❌ Out of scope by decision: local files only ([ADR 004](docs/decisions/004-resolve-open-decisions.md)) |
 
 ## Architecture

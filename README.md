@@ -16,7 +16,9 @@ Also on Hugging Face Spaces: [huggingface.co/spaces/SreyaThota/pipeline-medic](h
 
 <img src="docs/img/mobile-demo-replay.jpg" alt="Mobile demo replaying a real tokio CI failure: diagnosis, high risk, proposed ticket and notification" width="320">
 
-<!-- DEMO_GIF: ![Demo](docs/assets/demo.gif) -->
+<img src="docs/assets/demo.gif" alt="Animated walkthrough of the live demo: replaying a real tokio CI failure, then the results page" width="520">
+
+<sub>Captured from the live [mobile demo](https://sreyathota.github.io/pipeline-medic/). It replays real graph runs; nothing is generated live.</sub>
 
 - **Agent graph with a human in the loop.** A LangGraph pipeline (parse → diagnose → risk → propose) pauses at an `interrupt()` before any tool call; MCP tools are dry-run by default and every call is audited.
 - **Measured on real failures.** 123 failed GitHub Actions runs from 24 open-source repos with human-reviewed labels; retrieving on the last 15 log lines nearly doubled Recall@1 (0.413 vs 0.217).
